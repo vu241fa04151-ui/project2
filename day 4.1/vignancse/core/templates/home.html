@@ -1,0 +1,17 @@
+{% load static %}
+
+<html>
+<head>
+    <title>home</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+    <h1>Hello Vyshnavi!</h1>
+    {% for i in students %}
+    {{i.name}}
+    {{i.rollno}}
+    {% endfor %}
+</body>
+</html>
